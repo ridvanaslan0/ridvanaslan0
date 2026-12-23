@@ -1,8 +1,10 @@
 # Rıdvan Aslan
 
-I'm a DevSecOps and security developer. I build secure infrastructure and open-source defensive tools, mostly in C++, C# and Kotlin.
+I'm an independent software developer interested in cybersecurity, systems programming, and building useful software. I enjoy exploring how things work under the hood, experimenting with different technologies, and turning ideas into working projects.
 
-Nearly everything I make ends up in public repositories, so this page is the main record of it. More about me and what I'm working on is at [rio-dev.rf.gd](https://rio-dev.rf.gd) and on X at [@rio_dev0](https://x.com/rio_dev0).
+Most of my work revolves around security tools, desktop applications, and Android development. I also enjoy contributing to open-source software and building things that solve problems I encounter myself. I work mainly in C++, C, C#, Rust and Python.
+
+This page is a collection of my public work. More about me and what I'm working on is at [rio-dev.rf.gd](https://rio-dev.rf.gd) and on X at [@rio_dev0](https://x.com/rio_dev0).
 
 ## Projects I'm building
 
@@ -10,7 +12,7 @@ Nearly everything I make ends up in public repositories, so this page is the mai
 | --- | --- | --- |
 | [ARGUS](https://github.com/ridvanaslan0/ARGUS) | Single-binary console with 25 cybersecurity tools: cryptographic self-verification, attack-surface enumeration and defence auditing. Zero third-party dependencies. | C++17 |
 | [Glassy](https://github.com/ridvanaslan0/Glassy) | A tiny, dependency-free round screen magnifier for Windows with a liquid glass look. | C |
-| [Runeboard](https://github.com/ridvanaslan0/Runeboard) | Native Android keyboard with see-through keys, 83 languages and a black, white and red rune-tile design. | Kotlin |
+| [Runeboard](https://github.com/ridvanaslan0/Runeboard) | Native Android keyboard with see-through keys, 83 languages and a black, white and red rune-tile design. | Android |
 | [Wheat](https://github.com/ridvanaslan0/Wheat) | A retro Win9x-style desktop mascot that chats with an AI model and can operate your PC. | C# |
 
 ## Elsewhere
