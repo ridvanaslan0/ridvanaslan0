@@ -24,3 +24,9 @@ Nearly everything I make ends up in public repositories, so this page is the mai
 - YouTube — [@kaos.studio](https://www.youtube.com/@kaos.studio)
 - Discord — [profile](https://discord.com/users/1496246501947736249)
 - Email — [ridvanaslanoffical@gmail.com](mailto:ridvanaslanoffical@gmail.com)
+
+## Support
+
+If any of these tools save you time, you can buy me a coffee:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ridvanaslan0-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ridvanaslan0)
