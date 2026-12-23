@@ -1,19 +1,19 @@
 # Rıdvan Aslan
 
-**DevSecOps & Security Developer** — building secure infrastructure and open-source defensive tools.
+I'm a DevSecOps and security developer. I build secure infrastructure and open-source defensive tools, mostly in C++, C# and Kotlin. Most of what I publish here is small on purpose: a single-binary security toolkit, a desktop utility with no dependencies, a native keyboard. Things I can audit end to end and ship without a stack of third-party code.
 
-[Blog](https://rio-dev.rf.gd) · [X / Twitter](https://x.com/quassel_dev)
+Nearly everything I make ends up in public repositories, so this page is the main record of it. More about me and what I'm working on is at [rio-dev.rf.gd](https://rio-dev.rf.gd) and on X at [@quassel_dev](https://x.com/quassel_dev).
 
----
+## Projects I'm building
 
-## Things I'm building
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [ARGUS](https://github.com/ridvanaslan0/ARGUS) | Single-binary console with 25 cybersecurity tools: cryptographic self-verification, attack-surface enumeration and defence auditing. Zero third-party dependencies. | C++17 |
+| [Glassy](https://github.com/ridvanaslan0/Glassy) | A tiny, dependency-free round screen magnifier for Windows with a liquid glass look. | C |
+| [Runeboard](https://github.com/ridvanaslan0/Runeboard) | Native Android keyboard with see-through keys, 83 languages and a black, white and red rune-tile design. | Kotlin |
+| [Wheat](https://github.com/ridvanaslan0/Wheat) | A retro Win9x-style desktop mascot that chats with an AI model and can operate your PC. | C# |
 
-- **[ARGUS](https://github.com/ridvanaslan0/ARGUS)** — Single-binary C++17 console with 25 cybersecurity tools: cryptographic self-verification, attack-surface enumeration and defence auditing. Zero third-party dependencies.
-- **[Glassy](https://github.com/ridvanaslan0/Glassy)** — A tiny, dependency-free round screen magnifier for Windows with a liquid glass look.
-- **[Runeboard](https://github.com/ridvanaslan0/Runeboard)** — Native Android keyboard with see-through keys, 83 languages and a black, white and red rune-tile design.
-- **[Wheat](https://github.com/ridvanaslan0/Wheat)** — A tiny retro (Win9x-style) desktop mascot that chats with an AI model and can operate your PC.
-- **[clippy_enchanted](https://github.com/ridvanaslan0/clippy_enchanted)** — C# experiments.
+## Elsewhere
 
-## Stack
-
-`C++` · `C` · `C#` · `Kotlin` · `JavaScript` · `Linux` · `Windows`
+- Blog — [rio-dev.rf.gd](https://rio-dev.rf.gd)
+- X — [@quassel_dev](https://x.com/quassel_dev)
