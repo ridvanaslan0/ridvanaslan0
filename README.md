@@ -1,6 +1,6 @@
 # Rıdvan Aslan
 
-I'm a DevSecOps and security developer. I build secure infrastructure and open-source defensive tools, mostly in C++, C# and Kotlin. Most of what I publish here is small on purpose: a single-binary security toolkit, a desktop utility with no dependencies, a native keyboard. Things I can audit end to end and ship without a stack of third-party code.
+I'm a DevSecOps and security developer. I build secure infrastructure and open-source defensive tools, mostly in C++, C# and Kotlin.
 
 Nearly everything I make ends up in public repositories, so this page is the main record of it. More about me and what I'm working on is at [rio-dev.rf.gd](https://rio-dev.rf.gd) and on X at [@rio_dev0](https://x.com/rio_dev0).
 
