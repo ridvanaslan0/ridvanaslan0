@@ -15,5 +15,12 @@ Nearly everything I make ends up in public repositories, so this page is the mai
 
 ## Elsewhere
 
-- Blog — [rio-dev.rf.gd](https://rio-dev.rf.gd)
+- Website — [rio-dev.rf.gd](https://rio-dev.rf.gd)
+- GitHub — [ridvanaslan0](https://github.com/ridvanaslan0)
 - X — [@quassel_dev](https://x.com/quassel_dev)
+- Bluesky — [ridvanaslan.bsky.social](https://bsky.app/profile/ridvanaslan.bsky.social)
+- Instagram — [@ridvan.aslan0](https://instagram.com/ridvan.aslan0)
+- Medium — [@ridvanaslan0](https://medium.com/@ridvanaslan0)
+- YouTube — [@kaos.studio](https://www.youtube.com/@kaos.studio)
+- Discord — [profile](https://discord.com/users/1496246501947736249)
+- Email — [ridvanaslanoffical@gmail.com](mailto:ridvanaslanoffical@gmail.com)
