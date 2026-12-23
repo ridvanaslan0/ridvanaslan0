@@ -2,7 +2,7 @@
 
 I'm a DevSecOps and security developer. I build secure infrastructure and open-source defensive tools, mostly in C++, C# and Kotlin. Most of what I publish here is small on purpose: a single-binary security toolkit, a desktop utility with no dependencies, a native keyboard. Things I can audit end to end and ship without a stack of third-party code.
 
-Nearly everything I make ends up in public repositories, so this page is the main record of it. More about me and what I'm working on is at [rio-dev.rf.gd](https://rio-dev.rf.gd) and on X at [@quassel_dev](https://x.com/quassel_dev).
+Nearly everything I make ends up in public repositories, so this page is the main record of it. More about me and what I'm working on is at [rio-dev.rf.gd](https://rio-dev.rf.gd) and on X at [@rio_dev0](https://x.com/rio_dev0).
 
 ## Projects I'm building
 
@@ -17,7 +17,7 @@ Nearly everything I make ends up in public repositories, so this page is the mai
 
 - Website — [rio-dev.rf.gd](https://rio-dev.rf.gd)
 - GitHub — [ridvanaslan0](https://github.com/ridvanaslan0)
-- X — [@quassel_dev](https://x.com/quassel_dev)
+- X — [@rio_dev0](https://x.com/rio_dev0)
 - Bluesky — [ridvanaslan.bsky.social](https://bsky.app/profile/ridvanaslan.bsky.social)
 - Instagram — [@ridvan.aslan0](https://instagram.com/ridvan.aslan0)
 - Medium — [@ridvanaslan0](https://medium.com/@ridvanaslan0)
